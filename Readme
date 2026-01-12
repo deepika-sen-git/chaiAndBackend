@@ -1,0 +1,23 @@
+src
+index.js
+App
+constants
+industry standard folder structure:
+
+db
+models
+controllers
+routes
+middlewares
+utils
+more(depends)
+
+
+"express server listen" will listen routes
+initial step: create empty node application: npm init
+
+express: fast, web framework for Node.js
+
+port: virtual port,
+
+dotenv: 
